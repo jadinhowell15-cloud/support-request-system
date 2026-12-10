@@ -1,0 +1,23 @@
+name: Support Request
+
+description: Submit a support request.
+
+body:
+- type: input
+  id: requester
+  attributes:
+     label: Requester Name
+
+- type: dropdown
+  id: priority
+  attributes:
+     label: Priority
+     options:
+        - High
+        - Medium
+        - Low
+
+- type: textarea
+  id: details
+  attributes:
+     label: Request Details
